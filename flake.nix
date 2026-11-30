@@ -65,6 +65,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # No nixpkgs follows: the noctalia cachix only has builds for the
+    # upstream-pinned nixpkgs.
+    luciole.url = "github:noctalia-dev/luciole";
+
     lucidglyph = {
       url = "github:maximilionus/lucidglyph";
       flake = false;

@@ -1,4 +1,8 @@
-{config, ...}: {
+{
+  config,
+  inputs,
+  ...
+}: {
   # File managers, their archive handlers, and the shared menu definition
   # that makes Dolphin's "Open With" list match the rest of the session.
   #
@@ -24,6 +28,11 @@
   };
 
   flake.modules.homeManager.file-managers = {pkgs, ...}: {
+    imports = [inputs.luciole.homeModules.default];
+
+    # Luciole needs gvfs, which services.nix enables at system level.
+    programs.luciole.enable = true;
+
     home.packages = with pkgs; [
       nautilus
       kdePackages.dolphin
