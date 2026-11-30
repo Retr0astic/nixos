@@ -24,10 +24,11 @@ palette = true
 kind = "animation"
 shader = "glitch.glsl"
 
-# Layer surfaces (panels, launcher, notifications) unfold from a thin line.
-[effects.preset.unfold]
+# Layer surfaces (panels, launcher, notifications) drop in from the top edge
+# and grow evenly as they fade in.
+[effects.preset.drop]
 kind = "animation"
-shader = "unfold.glsl"
+shader = "drop.glsl"
 
 # Focused border: accent colours flow around the ring and light the desktop.
 [effects.preset.aurora]
