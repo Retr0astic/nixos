@@ -9,6 +9,7 @@
       mpv
       loupe
       swayimg
+      spotifast # Native Spotify client. Spicetify keeps the official one.
     ];
 
     # playerctld tracks which MPRIS player was active last and answers as a
