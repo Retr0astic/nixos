@@ -79,6 +79,14 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # Upstream flake, ahead of nixpkgs. Upstream asks for the nixpkgs follow:
+    # the window loads the system GL driver, which needs the same or a newer
+    # glibc. No public binary cache exists, so CI builds it from source.
+    spotifast = {
+      url = "github:crmne/spotifast";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nvf = {
       url = "github:notashelf/nvf";
       inputs.nixpkgs.follows = "nixpkgs";

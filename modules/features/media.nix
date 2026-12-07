@@ -1,4 +1,8 @@
-{config, ...}: {
+{
+  config,
+  inputs,
+  ...
+}: {
   # Media players and viewers. Desktop-only: bigrig does not name this.
   flake.modules.nixos.media = {
     home-manager.sharedModules = [config.flake.modules.homeManager.media];
@@ -9,7 +13,8 @@
       mpv
       loupe
       swayimg
-      spotifast # Native Spotify client. Spicetify keeps the official one.
+      # Native Spotify client, from its own flake. Spicetify keeps the official one.
+      inputs.spotifast.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
 
     # playerctld tracks which MPRIS player was active last and answers as a
