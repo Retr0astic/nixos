@@ -303,7 +303,6 @@ natural_scroll = false                          # Matches input.touchpad.natural
 # natural_scroll = false                        # Omit to preserve the libinput default
 # accel_profile = "flat"                        # Omit to preserve the libinput default
 sensitivity = 0.0                               # Pointer speed, -1.0 to 1.0
-scroll_wheel_step = 60                          # Logical pixels per layout-scroll action, 1-1000
 # scroll_button = "MouseBack"                   # Hold to scroll with pointer motion; omit to leave the device alone
 # scroll_button_lock = false                    # One press latches scrolling instead of holding
 
@@ -579,6 +578,7 @@ bottom = 4
 default_extent_fraction = 0.5                    # New columns open at half the output, so two fit side by side
 center_underfull_strip = true                   # Center a strip narrower than the viewport
 center_focused = "never"                        # never, always, or on_overflow
+scroll_step = 60                                # Logical pixels per layout-scroll action, 1-1000
 
 [layout.dwindle]
 # preserve_split = false                        # Keep every split direction fixed after creation
