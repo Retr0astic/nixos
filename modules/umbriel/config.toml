@@ -600,6 +600,12 @@ new_on_top = true                               # Put new windows at the top of 
 blur = true
 blur_optimized = false
 
+# Kitty paints its background at alpha 0.45 (modules/features/terminals.nix).
+# The default blur_ignore_alpha skips pixels that clear, so kitty got no blur.
+[[window_rule]]
+match.app_id = "^kitty$"
+blur_ignore_alpha = 0.0
+
 # Noctalia settings
 [[window_rule]]
 match.app_id = "^dev.noctalia.Noctalia$"
