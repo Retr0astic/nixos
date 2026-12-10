@@ -368,9 +368,11 @@ follows_mouse = "sloppy"                        # Focus the window the pointer e
 # by side.
 [[scratchpad]]
 name = "launchers"
+capture_launches = false                        # Launches from a shown pad open on the workspace below
 
 [[scratchpad]]
 name = "social"
+capture_launches = false                        # Launches from a shown pad open on the workspace below
 
 # ─────────────────────────────── Keybinds ───────────────────────────────────
 # Bind chords to compositor actions. A configuration file replaces the built-in
