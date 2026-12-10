@@ -12,7 +12,7 @@ in {
           "hyprland.start"
           (mkLuaInline ''
             function()
-              hl.exec_cmd("spotify")
+              hl.exec_cmd("spotifast")
               hl.exec_cmd("vesktop")
               hl.exec_cmd("easyeffects --gapplication-service")
 
@@ -41,7 +41,7 @@ in {
       (luaBind (key "M") ''hl.dsp.workspace.toggle_special("media")'')
       (luaBind (key "SHIFT + M") ''hl.dsp.window.move({ workspace = "special:media" })'')
       (luaBind (key "CTRL + A") (exec ''"vesktop"''))
-      (luaBind (key "CTRL + M") (exec ''"spotify"''))
+      (luaBind (key "CTRL + M") (exec ''"spotifast"''))
     ]);
 
     wayland.windowManager.hyprland.settings.window_rule = lib.mkIf config.wayland.windowManager.hyprland.enable (lib.mkAfter [
@@ -55,11 +55,11 @@ in {
         workspace = "special:chat silent";
       }
       {
-        match.class = "(Spotify|spotify)";
+        match.class = "spotifast";
         workspace = "special:media silent";
       }
       {
-        match.class = "(Spotify|spotify)";
+        match.class = "spotifast";
         idle_inhibit = "focus";
       }
     ]);

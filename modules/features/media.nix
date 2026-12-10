@@ -13,7 +13,7 @@
       mpv
       loupe
       swayimg
-      # Native Spotify client, from its own flake. Spicetify keeps the official one.
+      # Native Spotify client, from its own flake. It replaces Spicetify.
       inputs.spotifast.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
 

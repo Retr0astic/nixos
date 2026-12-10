@@ -48,7 +48,7 @@ files = ["noctalia.toml"]                                      # Example: ["~/.c
 # ────────────────────────────────────────────────────────────────────────────
 
 [general]
-autostart = ["noctalia", "spotify", "vesktop", "easyeffects --gapplication-service", "bash ~/nixos/modules/umbriel/effects/cursor-fullscreen-guard.sh"] # Commands run once when the session starts
+autostart = ["noctalia", "spotifast", "vesktop", "easyeffects --gapplication-service", "bash ~/nixos/modules/umbriel/effects/cursor-fullscreen-guard.sh"] # Commands run once when the session starts
 # mod_key = "Super"                             # Force Super instead of nested-session Alt
 xwayland = true                                 # Requires xwayland-satellite; restart to change
 show_cheatsheet = true                          # Show the keybind overlay on startup
@@ -488,7 +488,7 @@ name = "social"
 "Mod+Ctrl+V" = "effect-screen-set vignette"      # Screen vignette on, with the same scanout cost
 "Mod+Ctrl+Shift+V" = "effect-screen-set off"
 "Mod+Ctrl+A" = "spawn vesktop"
-"Mod+Ctrl+M" = "spawn spotify"
+"Mod+Ctrl+M" = "spawn spotifast"
 
 # Optional navigation and sizing recipes. These chords do not replace active
 # bindings above when uncommented.
@@ -741,7 +741,7 @@ default_scratchpad = "launchers"
 # Chat and media apps open hidden in the social scratchpad (unfocused, so
 # they don't steal focus on launch — matches "silent" on the Hyprland side).
 # Vesktop takes 40% of the usable area (2029 px of 5073) in the centre.
-# Spotify and Ferdium (or WhatsApp in Zen) take 29% (1471 px), 16 px to its
+# Spotifast and Ferdium (or WhatsApp in Zen) take 29% (1471 px), 16 px to its
 # right and left. The x values count from the left edge of the usable area,
 # after the bar.
 [[window_rule]]
@@ -767,7 +767,7 @@ default_floating_size = { width = 0.29, height = 0.92 }
 default_position = { x = 35, y = 57, anchor = "top_left" }
 
 [[window_rule]]
-match.app_id = ["^(Spotify|spotify)$", "^(feishin|Feishin)$"]  # Music players share the right-hand slot
+match.app_id = ["^spotifast$", "^(feishin|Feishin)$"]  # Music players share the right-hand slot
 default_scratchpad = "social"
 default_focused = false
 default_floating_size = { width = 0.29, height = 0.92 }

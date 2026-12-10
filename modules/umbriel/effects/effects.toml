@@ -60,7 +60,7 @@ kind = "border"
 choose = ["aurora", "pulse", "audio", "beat"]
 selection = "round_robin"
 
-# Spotify's border: a spectrum ring. Each point of the ring rises with one
+# Spotifast's border: a spectrum ring. Each point of the ring rises with one
 # band, mirrored around the window, and the bass floods the glow.
 [effects.preset.beat]
 kind = "border"

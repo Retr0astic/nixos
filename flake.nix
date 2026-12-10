@@ -97,10 +97,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    spicetify-nix = {
-      url = "github:Gerg-L/spicetify-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     opends5 = {
       url = "github:LordVicky/OpenDS5/dev";
       inputs.nixpkgs.follows = "nixpkgs";

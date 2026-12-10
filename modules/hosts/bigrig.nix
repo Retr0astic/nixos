@@ -6,7 +6,7 @@
   m = config.flake.modules.nixos;
 
   # Headless server: no graphics, gaming, browser, fonts, appearance,
-  # media, file-managers, spicetify, opends5, audio, terminals, xdg, or any
+  # media, file-managers, opends5, audio, terminals, xdg, or any
   # compositor. Uses starship-bigrig instead of chapel's starship (different
   # style, no noctalia palette dependency).
   base = [
