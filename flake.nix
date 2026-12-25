@@ -35,6 +35,13 @@
       url = "github:caelestia-dots/shell";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.caelestia-cli.follows = "caelestia-cli";
+      # The GitHub mirror, not git.outfoxxed.me. On 2026-12-25 that server
+      # refused an anonymous fetch and broke the daily update. An override
+      # replaces the shell's own input entry, so the follow is repeated here.
+      inputs.quickshell = {
+        url = "github:quickshell-mirror/quickshell";
+        inputs.nixpkgs.follows = "nixpkgs";
+      };
     };
 
     # Tracked here, not through caelestia-shell's own lock, so the daily
