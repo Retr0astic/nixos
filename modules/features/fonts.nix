@@ -15,7 +15,10 @@
           rubik
           figtree
           jetbrains-mono
-          iosevka
+          # nixpkgs builds this with nodejs_latest and passes npm a flag that
+          # Node.js 27 rejects (2026-12-24). Use plain `iosevka` again when
+          # the package builds with Node.js 27.
+          (iosevka.override {nodejs_latest = nodejs_26;})
           noto-fonts
           noto-fonts-color-emoji
           nerd-fonts.jetbrains-mono
