@@ -70,7 +70,11 @@ in {
           (ps.kde-material-you-colors or pkgs.kde-material-you-colors)
           ps.libsass
           ps.loguru
-          ps.material-color-utilities
+          # The build repacks its wheel, and wheel 0.48 needs `packaging` for
+          # that (nixpkgs, 2026-12-24). nixpkgs does not list it.
+          (ps.material-color-utilities.overridePythonAttrs (old: {
+            nativeBuildInputs = (old.nativeBuildInputs or []) ++ [ps.packaging];
+          }))
           ps.materialyoucolor
           ps.numpy
           ps.pillow
