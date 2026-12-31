@@ -18,6 +18,8 @@
             else
               pyprev.mdformat-footnote.overridePythonAttrs {
                 version = "0.1.3-unstable-2026-08-31";
+                # Later nixpkgs revisions build 0.1.3 with flit-core_3.
+                build-system = [pyprev.flit-core];
                 src = final.fetchFromGitHub {
                   owner = "executablebooks";
                   repo = "mdformat-footnote";
